@@ -79,3 +79,4 @@ Table of Contents
 - [macOS Matrix](https://attack.mitre.org/matrices/enterprise/macos/)
 - [Awesome Red Teaming](https://github.com/yeyintminthuhtut/Awesome-Red-Teaming)
 - [Awesome Windows Red Team](https://github.com/marcosValle/awesome-windows-red-team)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
